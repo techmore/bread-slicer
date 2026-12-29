@@ -1,0 +1,170 @@
+Group,Component,X mm,Y mm,Z mm,Size X,Size Y,Size Z
+01 Chassis,001 Elastomer foot,-507.0,-208.0,9.0,52.0,52.0,18.0
+01 Chassis,002 Foot seat,-507.0,-208.0,21.0,42.0,42.0,6.0
+01 Chassis,003 Elastomer foot,-507.0,208.0,9.0,52.0,52.0,18.0
+01 Chassis,004 Foot seat,-507.0,208.0,21.0,42.0,42.0,6.0
+01 Chassis,005 Elastomer foot,507.0,-208.0,9.0,52.0,52.0,18.0
+01 Chassis,006 Foot seat,507.0,-208.0,21.0,42.0,42.0,6.0
+01 Chassis,007 Elastomer foot,507.0,208.0,9.0,52.0,52.0,18.0
+01 Chassis,008 Foot seat,507.0,208.0,21.0,42.0,42.0,6.0
+01 Chassis,009 Bottom pan,0.0,0.0,27.0,1140.0,520.0,6.0
+01 Chassis,010 End shell,-566.0,0.0,79.0,8.0,520.0,98.0
+01 Chassis,011 Dry bay divider,-117.0,0.0,75.0,4.0,504.0,90.0
+01 Chassis,012 Service fascia,-341.0,-256.0,77.0,442.0,8.0,94.0
+01 Chassis,013 Deck support,-284.0,0.0,123.0,556.0,504.0,6.0
+01 Chassis,014 End shell,566.0,0.0,79.0,8.0,520.0,98.0
+01 Chassis,015 Dry bay divider,117.0,0.0,75.0,4.0,504.0,90.0
+01 Chassis,016 Service fascia,341.0,-256.0,77.0,442.0,8.0,94.0
+01 Chassis,017 Deck support,284.0,0.0,123.0,556.0,504.0,6.0
+01 Chassis,018 Rear panel,0.0,257.0,77.0,1120.0,6.0,94.0
+02 Food path,019 Lift out deck,-280.0,-5.0,129.0,552.0,364.0,6.0
+02 Food path,020 Rear curb,-286.0,175.0,145.0,540.0,4.0,26.0
+02 Food path,021 Front curb,-286.0,-184.0,145.0,540.0,4.0,26.0
+02 Food path,022 Lift out deck,280.0,-5.0,129.0,552.0,364.0,6.0
+02 Food path,023 Rear curb,286.0,175.0,145.0,540.0,4.0,26.0
+02 Food path,024 Front curb,286.0,-184.0,145.0,540.0,4.0,26.0
+03 Crumb drawer,025 Crumb pan,0.0,-33.0,37.0,220.0,436.0,3.0
+03 Crumb drawer,026 Drawer side,-108.5,-33.0,67.0,3.0,436.0,57.0
+03 Crumb drawer,027 Drawer side,108.5,-33.0,67.0,3.0,436.0,57.0
+03 Crumb drawer,028 Drawer back,0.0,183.0,67.0,214.0,4.0,57.0
+03 Crumb drawer,029 Drawer fascia,0.0,-256.0,76.0,232.0,8.0,92.0
+03 Crumb drawer,030 Pull mockup - metal in service,0.0,-274.5,76.0,148.0,29.0,30.0
+04 Feed,031 Guide extrusion,-301.0,215.0,140.0,502.0,58.0,28.0
+04 Feed,032 Linear rail,-301.0,195.0,160.0,502.0,13.0,12.0
+04 Feed,033 Synchronous pulley,-67.0,222.0,170.0,31.8,31.8,26.0
+04 Feed,034 Synchronous pulley,-520.0,222.0,170.0,31.8,31.8,26.0
+04 Feed,035 Belt run,-293.5,205.0,170.0,453.0,2.0,17.0
+04 Feed,036 Belt run,-293.5,239.0,170.0,453.0,2.0,17.0
+04 Feed,037 Bearing carriage,-233.0,194.0,177.0,50.0,20.0,22.0
+04 Feed,038 Belt tab,-233.0,199.0,190.5,24.0,23.0,5.0
+04 Feed,039 Over curb bridge,-180.0,138.25,201.0,18.0,94.5,16.0
+04 Feed,040 Offset arm,-206.5,190.0,201.0,71.0,9.0,16.0
+04 Feed,041 Floating paddle,-180.0,0.0,190.0,9.0,182.0,110.0
+04 Feed,042 Compliant face,-173.0,0.0,190.0,5.0,176.0,102.0
+04 Feed,043 Guide pin,-190.0,-62.0,192.0,11.0,12.0,12.0
+04 Feed,044 Home or limit target sensor,-72.0,244.0,174.0,35.5,8.0,8.0
+04 Feed,045 Guide pin,-190.0,62.0,192.0,11.0,12.0,12.0
+04 Feed,046 Home or limit target sensor,-502.0,244.0,174.0,35.5,8.0,8.0
+04 Feed,047 STP-MTR-23079 envelope,-520.0,222.0,76.5,57.0,57.0,74.0
+04 Feed,048 Shaft envelope,-520.0,222.0,137.75,6.4,6.4,38.5
+04 Feed,049 Motor flange,-520.0,222.0,116.0,57.0,57.0,5.0
+04 Feed,050 Encoder stub,-67.0,222.0,132.0,8.0,8.0,44.0
+04 Feed,051 Feedback encoder envelope,-67.0,222.0,81.0,58.0,58.0,58.0
+04 Feed,052 Belt cover,-305.0,233.0,196.0,497.0,38.0,4.0
+05 Follower,053 Guide extrusion,301.0,215.0,140.0,502.0,58.0,28.0
+05 Follower,054 Linear rail,301.0,195.0,160.0,502.0,13.0,12.0
+05 Follower,055 Synchronous pulley,67.0,222.0,170.0,31.8,31.8,26.0
+05 Follower,056 Synchronous pulley,520.0,222.0,170.0,31.8,31.8,26.0
+05 Follower,057 Belt run,293.5,205.0,170.0,453.0,2.0,17.0
+05 Follower,058 Belt run,293.5,239.0,170.0,453.0,2.0,17.0
+05 Follower,059 Bearing carriage,233.0,194.0,177.0,50.0,20.0,22.0
+05 Follower,060 Belt tab,233.0,199.0,190.5,24.0,23.0,5.0
+05 Follower,061 Over curb bridge,180.0,138.25,201.0,18.0,94.5,16.0
+05 Follower,062 Offset arm,206.5,190.0,201.0,71.0,9.0,16.0
+05 Follower,063 Floating paddle,180.0,0.0,190.0,9.0,182.0,110.0
+05 Follower,064 Compliant face,173.0,0.0,190.0,5.0,176.0,102.0
+05 Follower,065 Guide pin,190.0,-62.0,192.0,11.0,12.0,12.0
+05 Follower,066 Home or limit target sensor,72.0,244.0,174.0,35.5,8.0,8.0
+05 Follower,067 Guide pin,190.0,62.0,192.0,11.0,12.0,12.0
+05 Follower,068 Home or limit target sensor,502.0,244.0,174.0,35.5,8.0,8.0
+05 Follower,069 STP-MTR-23079 envelope,520.0,222.0,76.5,57.0,57.0,74.0
+05 Follower,070 Shaft envelope,520.0,222.0,137.75,6.4,6.4,38.5
+05 Follower,071 Motor flange,520.0,222.0,116.0,57.0,57.0,5.0
+05 Follower,072 Encoder stub,67.0,222.0,132.0,8.0,8.0,44.0
+05 Follower,073 Feedback encoder envelope,67.0,222.0,81.0,58.0,58.0,58.0
+05 Follower,074 Belt cover,305.0,233.0,196.0,497.0,38.0,4.0
+06 Cutter,075 Portal leg,0.0,-222.0,249.0,80.0,54.0,206.0
+06 Cutter,076 Guide column,0.0,-191.0,249.0,32.0,8.0,206.0
+06 Cutter,077 Saw slide,0.0,-180.0,318.0,12.0,14.0,28.0
+06 Cutter,078 Guarded leg shoe,0.0,-222.0,137.0,94.0,62.0,18.0
+06 Cutter,079 Portal leg,0.0,222.0,249.0,80.0,54.0,206.0
+06 Cutter,080 Guide column,0.0,191.0,249.0,32.0,8.0,206.0
+06 Cutter,081 Saw slide,0.0,180.0,318.0,12.0,14.0,28.0
+06 Cutter,082 Guarded leg shoe,0.0,222.0,137.0,94.0,62.0,18.0
+06 Cutter,083 Fixed tension bridge,0.0,0.0,341.0,20.0,346.0,14.0
+06 Cutter,084 Serrated strip envelope - parked,0.0,0.0,311.0,1.2,346.0,22.0
+06 Cutter,085 Head bed,0.0,0.0,358.0,136.0,500.0,12.0
+06 Cutter,086 Lift screw envelope,0.0,-208.0,397.0,16.0,16.0,66.0
+06 Cutter,087 Lift hub,0.0,-208.0,433.0,38.0,38.0,6.0
+06 Cutter,088 Lift screw envelope,0.0,208.0,397.0,16.0,16.0,66.0
+06 Cutter,089 Lift hub,0.0,208.0,433.0,38.0,38.0,6.0
+06 Cutter,090 Saw drive RFQ envelope,0.0,0.0,403.0,104.0,256.0,76.0
+06 Cutter,091 Transfer drive,0.0,-161.0,401.0,64.0,62.0,52.0
+06 Cutter,092 Transfer drive,0.0,161.0,401.0,64.0,62.0,52.0
+06 Cutter,093 Service hood,0.0,0.0,410.35,150.0,514.0,111.3
+06 Cutter,094 Cap rib,-45.0,145.0,467.0,7.0,124.0,2.0
+06 Cutter,095 Cap rib,-30.0,145.0,467.0,7.0,124.0,2.0
+06 Cutter,096 Cap rib,-15.0,145.0,467.0,7.0,124.0,2.0
+06 Cutter,097 Cap rib,0.0,145.0,467.0,7.0,124.0,2.0
+06 Cutter,098 Cap rib,15.0,145.0,467.0,7.0,124.0,2.0
+06 Cutter,099 Cap rib,30.0,145.0,467.0,7.0,124.0,2.0
+06 Cutter,100 Cap rib,45.0,145.0,467.0,7.0,124.0,2.0
+07 Guards,101 Clear face,-323.0,-256.0,242.0,492.0,6.0,220.0
+07 Guards,102 Clear face,-323.0,256.0,242.0,492.0,6.0,220.0
+07 Guards,103 Clear end,-567.0,0.0,242.0,6.0,506.0,220.0
+07 Guards,104 Clear lid,-323.0,0.0,355.0,492.0,518.0,6.0
+07 Guards,105 Lid edge,-323.0,-245.0,363.0,492.0,22.0,10.0
+07 Guards,106 Hinge,-478.0,267.0,355.0,64.0,16.0,16.0
+07 Guards,107 Handle post,-397.0,-220.0,376.0,16.0,22.0,36.0
+07 Guards,108 Lid edge,-323.0,245.0,363.0,492.0,22.0,10.0
+07 Guards,109 Hinge,-168.0,267.0,355.0,64.0,16.0,16.0
+07 Guards,110 Handle post,-249.0,-220.0,376.0,16.0,22.0,36.0
+07 Guards,111 Lid grip,-323.0,-220.0,404.5,180.0,30.0,21.0
+07 Guards,112 Guard lock allowance,-130.0,-228.0,225.0,98.0,42.0,58.0
+07 Guards,113 Lock tongue allowance,-130.0,-239.0,303.0,22.0,12.0,98.0
+07 Guards,114 Clear face,323.0,-256.0,242.0,492.0,6.0,220.0
+07 Guards,115 Clear face,323.0,256.0,242.0,492.0,6.0,220.0
+07 Guards,116 Clear end,567.0,0.0,242.0,6.0,506.0,220.0
+07 Guards,117 Clear lid,323.0,0.0,355.0,492.0,518.0,6.0
+07 Guards,118 Lid edge,323.0,-245.0,363.0,492.0,22.0,10.0
+07 Guards,119 Hinge,168.0,267.0,355.0,64.0,16.0,16.0
+07 Guards,120 Handle post,249.0,-220.0,376.0,16.0,22.0,36.0
+07 Guards,121 Lid edge,323.0,245.0,363.0,492.0,22.0,10.0
+07 Guards,122 Hinge,478.0,267.0,355.0,64.0,16.0,16.0
+07 Guards,123 Handle post,397.0,-220.0,376.0,16.0,22.0,36.0
+07 Guards,124 Lid grip,323.0,-220.0,404.5,180.0,30.0,21.0
+07 Guards,125 Guard lock allowance,130.0,-228.0,225.0,98.0,42.0,58.0
+07 Guards,126 Lock tongue allowance,130.0,-239.0,303.0,22.0,12.0,98.0
+07 Guards,127 Center shield,0.0,-256.0,240.0,154.0,6.0,224.0
+07 Guards,128 Center shield,0.0,256.0,240.0,154.0,6.0,224.0
+07 Guards,129 Tunnel roof,-58.0,0.0,344.0,38.0,386.0,5.0
+07 Guards,130 Tunnel roof,58.0,0.0,344.0,38.0,386.0,5.0
+08 Controls,131 Electronics tray,-300.0,0.0,34.0,342.0,328.0,8.0
+08 Controls,132 STP-DRV-4830 envelope,-390.0,55.0,76.0,120.0,110.0,76.0
+08 Controls,133 Electronics tray,300.0,0.0,34.0,342.0,328.0,8.0
+08 Controls,134 STP-DRV-4830 envelope,390.0,55.0,76.0,120.0,110.0,76.0
+08 Controls,135 PSRS-24-120,-275.0,35.0,76.0,95.0,156.0,76.0
+08 Controls,136 C2-01CPU and C2-14D2,-175.0,35.0,76.0,86.0,156.0,76.0
+08 Controls,137 Safety relay reserve,186.0,35.0,76.0,90.0,156.0,76.0
+08 Controls,138 Safety expansion,280.0,35.0,76.0,86.0,156.0,76.0
+08 Controls,139 HMI bezel,336.0,-266.0,78.0,145.0,12.0,98.0
+08 Controls,140 EA3-T4CL screen,336.0,-273.0,78.0,115.0,2.0,67.0
+08 Controls,141 Thickness preset,295.0,-275.0,74.0,22.0,2.0,26.0
+08 Controls,142 Thickness preset,322.0,-275.0,74.0,22.0,2.0,26.0
+08 Controls,143 Thickness preset,349.0,-275.0,74.0,22.0,2.0,26.0
+08 Controls,144 Thickness preset,376.0,-275.0,74.0,22.0,2.0,26.0
+08 Controls,145 Button collar,456.0,-265.0,78.0,42.0,10.0,42.0
+08 Controls,146 Operator,456.0,-281.0,78.0,28.0,22.0,28.0
+08 Controls,147 Button collar,518.0,-265.0,78.0,58.0,10.0,58.0
+08 Controls,148 Operator,518.0,-281.0,78.0,44.0,22.0,44.0
+08 Controls,149 Service louver,-498.0,-261.0,77.0,6.0,2.0,49.0
+08 Controls,150 Service louver,-484.0,-261.0,77.0,6.0,2.0,49.0
+08 Controls,151 Service louver,-470.0,-261.0,77.0,6.0,2.0,49.0
+08 Controls,152 Service louver,-456.0,-261.0,77.0,6.0,2.0,49.0
+08 Controls,153 Service louver,-442.0,-261.0,77.0,6.0,2.0,49.0
+08 Controls,154 Service louver,-428.0,-261.0,77.0,6.0,2.0,49.0
+08 Controls,155 Service louver,-414.0,-261.0,77.0,6.0,2.0,49.0
+08 Controls,156 Service louver,-400.0,-261.0,77.0,6.0,2.0,49.0
+08 Controls,157 Service louver,-386.0,-261.0,77.0,6.0,2.0,49.0
+08 Controls,158 Service louver,-372.0,-261.0,77.0,6.0,2.0,49.0
+08 Controls,159 Service louver,-358.0,-261.0,77.0,6.0,2.0,49.0
+08 Controls,160 Identification panel,-223.0,-262.0,76.0,155.0,4.0,42.0
+08 Controls,161 Badge screw,-291.0,-265.0,76.0,6.0,2.0,6.0
+08 Controls,162 Badge screw,-155.0,-265.0,76.0,6.0,2.0,6.0
+08 Controls,163 Top mounted travel sensing window,-100.0,0.0,362.0,34.0,58.0,8.0
+08 Controls,164 Paddle force interface,-188.0,0.0,191.0,7.0,65.0,45.0
+08 Controls,165 Drawer presence sensor,-99.0,190.0,76.0,20.0,10.0,12.0
+08 Controls,166 Top mounted travel sensing window,100.0,0.0,362.0,34.0,58.0,8.0
+08 Controls,167 Paddle force interface,188.0,0.0,191.0,7.0,65.0,45.0
+08 Controls,168 Drawer presence sensor,99.0,190.0,76.0,20.0,10.0,12.0
+09 Sample,169 340 mm loaf proxy,0.0,0.0,194.0,340.0,172.0,124.0

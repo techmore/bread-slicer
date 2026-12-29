@@ -1,6 +1,14 @@
-# Automatic sourdough slicer | Small bakery and café
+# Café 48 · Automatic sourdough slicer
 
-**Current direction** — 600–1,500 g rounds and long loaves. Load once, choose thickness and run the enclosed cycle without holding the bread. Supervision required. No purchase approved or made.
+[3D assembly and design review](compact/README.md) · [Plywood mockup and prints](compact/materials.md) · [Download ZIP](https://github.com/techmore/bread-slicer/archive/refs/heads/main.zip)
+
+![Café 48 assembly](compact/assembly.png)
+
+Extract the ZIP and open **compact/explore.html** for the offline 3D viewer and **compact/cost.html** for the US cost planner. The custom design is at the layout stage. Only the unpowered dry-fit prototype is ready for a trial build.
+
+## Commercial benchmark and trial plan
+
+**Bakery requirements** — 600–1,500 g rounds and long loaves. Load once, choose thickness and run the enclosed cycle without holding the bread. Supervision required. No purchase approved or made.
 
 [Design and acceptance tests](docs/automatic.md) · [Commercial quote checklist](bakery-quote.csv) · [Bakery trial log](docs/bakery-trial.csv) · [Download project](https://github.com/techmore/bread-slicer/archive/refs/heads/main.zip)
 

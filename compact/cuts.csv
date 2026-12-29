@@ -1,0 +1,10 @@
+Stock,Part,X mm,Y mm,Along sheet mm,Across sheet mm
+Birch A,Floor,0,0,1140,520
+Birch B,Upright 0,0,0,220,520
+Birch B,Upright 1,224,0,220,520
+Birch B,Upright 2,448,0,220,520
+Birch B,Upright 3,672,0,220,520
+Birch B,Loose paddle 0,896,0,110,182
+Acrylic,Window 0,0,0,492,518
+Birch B,Loose paddle 1,896,186,110,182
+Acrylic,Window 1,496,0,492,518

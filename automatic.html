@@ -30,15 +30,16 @@ small{display:block;margin:10px 0}
 <g id="drawing"></g></svg>
 <output id="out" aria-live="polite"></output>
 <small id="bounds"></small>
-<p>Width affects screening only. The side view uses different horizontal and vertical scales. Gold shows full slices. Dark ends share the remainder so the last cut never targets a tiny sliver. The illustration shows the planned result inside the cabinet, not the blade path. The two end allowances are provisional.</p>
+<p>Width affects screening only. The side view uses different horizontal and vertical scales. Gold shows full slices. Dark ends share the remainder so the last cut never targets a tiny sliver. The illustration shows the planned result inside the cabinet, not the blade path. Café 48 reserves at least 24 mm at each end, increasing to 36 mm for a 480 mm loaf. This keeps paddle travel within the CAD study. Actual heel loss requires testing.</p>
 <a href="docs/automatic.md">Engineering requirements</a> · <a href="index.html">Five-slice calculator</a>
 <script>
 const get=id=>document.getElementById(id)
-const limits=[150,480,85,330,70,155],end=18
+const limits=[150,480,85,330,70,155]
 function plan(l,w,h,t,f){
  const [a,b,c,d,e,g]=limits
  if(f!=='Normal')return {msg:f+' · Motion inhibited. Require fault review and deliberate reset. No automatic retry.'}
  if(![l,w,h].every(Number.isInteger)||l<a||l>b||w<c||w>d||h<e||h>g)return {msg:'Outside proposed range · Reject before starting.'}
+ const end=Math.max(24,l-444)
  const n=Math.floor((l-2*end)/t),heel=(l-n*t)/2
  return {n,heel,msg:n+' × '+t+' mm slices · two '+heel+' mm ends · '+(n+1)+' cuts'}
 }
