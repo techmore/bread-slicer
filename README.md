@@ -1,3 +1,13 @@
+# Café B · Stationary-loaf redesign
+
+[3D model and under-$1,000 feasibility review](bench/README.md) · [Download project](https://github.com/techmore/bread-slicer/archive/refs/heads/main.zip)
+
+Open **bench/Cafe-B.html** from the extracted ZIP. The new model explores fixed-spacing cassettes. A complete powered machine under the cap is still unverified.
+
+![Café B](bench/preview.png)
+
+---
+
 # Café 48 · Automatic sourdough slicer
 
 [3D assembly and design review](compact/README.md) · [Plywood mockup and prints](compact/materials.md) · [Download ZIP](https://github.com/techmore/bread-slicer/archive/refs/heads/main.zip)
