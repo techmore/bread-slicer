@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 610" width="1120" height="610">
+<rect width="1120" height="610" fill="#f6f5ee"/>
+<g font-family="Arial, sans-serif" fill="#123844">
+<text x="40" y="42" font-size="14" font-weight="700" fill="#14776f">BREAD SLICER     /     MECHANISM STUDY                                         01    •    BENCH MODEL</text>
+<text x="40" y="91" font-size="38" font-weight="700" fill="#123844">How the carriage sets up a slice</text>
+<text x="40" y="121" font-size="18" font-weight="400" fill="#123844">Hand-driven demonstration   /   116 × 150 mm base   /   no cutting edge</text>
+<polygon points="8.00,356.16 307.28,504.64 307.28,516.24 8.00,367.76" fill="#69818b" stroke="#193744" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="694.28,312.64 307.28,504.64 307.28,516.24 694.28,324.24" fill="#455e6d" stroke="#193744" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="395.00,164.16 694.28,312.64 307.28,504.64 8.00,356.16" fill="#c8d6d8" stroke="#193744" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="8.00,347.46 18.32,352.58 18.32,361.28 8.00,356.16" fill="#69818b" stroke="#193744" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="405.32,160.58 18.32,352.58 18.32,361.28 405.32,169.28" fill="#455e6d" stroke="#193744" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="395.00,155.46 405.32,160.58 18.32,352.58 8.00,347.46" fill="#c8d6d8" stroke="#193744" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="209.24,447.30 219.56,452.42 219.56,461.12 209.24,456.00" fill="#69818b" stroke="#193744" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="606.56,260.42 219.56,452.42 219.56,461.12 606.56,269.12" fill="#455e6d" stroke="#193744" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="596.24,255.30 606.56,260.42 219.56,452.42 209.24,447.30" fill="#c8d6d8" stroke="#193744" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="148.35,286.19 337.21,379.89 337.21,391.49 148.35,297.79" fill="#31526c" stroke="#193744" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="492.01,303.09 337.21,379.89 337.21,391.49 492.01,314.69" fill="#17374b" stroke="#193744" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="303.15,209.39 492.01,303.09 337.21,379.89 148.35,286.19" fill="#507690" stroke="#193744" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="305.73,203.51 481.69,290.81 481.69,308.21 305.73,220.91" fill="#31526c" stroke="#193744" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="492.01,285.69 481.69,290.81 481.69,308.21 492.01,303.09" fill="#17374b" stroke="#193744" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="316.05,198.39 492.01,285.69 481.69,290.81 305.73,203.51" fill="#507690" stroke="#193744" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="148.35,251.39 161.25,257.79 161.25,292.59 148.35,286.19" fill="#31526c" stroke="#193744" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="316.05,180.99 161.25,257.79 161.25,292.59 316.05,215.79" fill="#17374b" stroke="#193744" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="303.15,174.59 316.05,180.99 161.25,257.79 148.35,251.39" fill="#507690" stroke="#193744" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="224.72,248.50 400.16,335.54 400.16,390.64 224.72,303.60" fill="#d78935" stroke="#193744" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="508.52,281.78 400.16,335.54 400.16,390.64 508.52,336.88" fill="#b5672a" stroke="#193744" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="333.08,194.74 508.52,281.78 400.16,335.54 224.72,248.50" fill="#ffc670" stroke="#193744" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="237.62,240.40 387.26,314.64 387.26,329.14 237.62,254.90" fill="#d78935" stroke="#193744" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="495.62,260.88 387.26,314.64 387.26,329.14 495.62,275.38" fill="#b5672a" stroke="#193744" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="345.98,186.64 495.62,260.88 387.26,314.64 237.62,240.40" fill="#ffc670" stroke="#193744" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="250.52,424.28 291.80,444.76 291.80,496.96 250.52,476.48" fill="#19887f" stroke="#193744" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="678.80,252.76 291.80,444.76 291.80,496.96 678.80,304.96" fill="#12665d" stroke="#193744" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="637.52,232.28 678.80,252.76 291.80,444.76 250.52,424.28" fill="#52c5b2" stroke="#193744" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="291.80,447.66 307.28,455.34 307.28,504.64 291.80,496.96" fill="#69818b" stroke="#193744" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="694.28,263.34 307.28,455.34 307.28,504.64 694.28,312.64" fill="#455e6d" stroke="#193744" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="678.80,255.66 694.28,263.34 307.28,455.34 291.80,447.66" fill="#c8d6d8" stroke="#193744" stroke-width="1.2" stroke-linejoin="round"/>
+<rect x="754" y="169" width="20" height="20" fill="#69818b"/>
+<text x="790" y="184" font-size="21" font-weight="700" fill="#123844">Track</text>
+<text x="790" y="210" font-size="17" font-weight="400" fill="#123844">Two rails guide 90 mm of travel.</text>
+<rect x="754" y="243" width="20" height="20" fill="#19887f"/>
+<text x="790" y="258" font-size="21" font-weight="700" fill="#123844">Stop insert</text>
+<text x="790" y="284" font-size="17" font-weight="400" fill="#123844">Seat against the tall outer wall.</text>
+<rect x="754" y="317" width="20" height="20" fill="#31526c"/>
+<text x="790" y="332" font-size="21" font-weight="700" fill="#123844">Sliding carriage</text>
+<text x="790" y="358" font-size="17" font-weight="400" fill="#123844">Move by hand along the rails.</text>
+<rect x="754" y="391" width="20" height="20" fill="#d78935"/>
+<text x="790" y="406" font-size="21" font-weight="700" fill="#123844">Dummy loaf</text>
+<text x="790" y="432" font-size="17" font-weight="400" fill="#123844">Slide sideways to meet the stop.</text>
+<text x="750" y="498" font-size="22" font-weight="700" fill="#123844">12 mm example</text>
+<text x="750" y="525" font-size="18" font-weight="400" fill="#123844">28 mm channel − 16 mm insert</text>
+<text x="750" y="551" font-size="18" font-weight="400" fill="#123844">= 12 mm beyond the rail edge</text>
+<text x="40" y="577" font-size="16" font-weight="700" fill="#123844">Independent model   /   No parts fit onto the powered appliance.</text>
+</g></svg>

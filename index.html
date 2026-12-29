@@ -1,0 +1,55 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Slice lab • FS-250</title>
+<style>
+body{margin:4% auto;padding:0 5%;max-width:980px;font:17px/1.45 system-ui;background:#f6f5ee;color:#123844}
+h1{font-size:clamp(32px,5vw,52px);line-height:1.08;letter-spacing:-.04em;margin:15px 0}
+b,output,a{color:#09665e}section{display:grid;grid-template-columns:1fr 1fr;gap:6%;align-items:center;border-block:1px solid #abc2bf;padding:20px 0;margin:25px 0}
+svg,img{width:100%;display:block}input{font:inherit;accent-color:#09786a;width:100%;box-sizing:border-box;padding:8px}
+input[type=number]{width:75px;margin:4px 0} small{display:block;margin:10px 0} output{font-weight:700;display:block;margin:12px 0}
+@media(max-width:700px){section{display:block}}
+</style>
+<b>FS-250 &nbsp; / &nbsp; POWERED SLICING STUDY</b>
+<h1>What sets the slice thickness?</h1>
+<p>The motor moves the edge. The offset between the support plate and the blade plane sets the nominal slice. The operator moves the carriage. This top view exaggerates the offset.</p>
+<section><svg viewBox="0 0 420 340" role="img" aria-label="Conceptual top view of a loaf against a support plate beside the blade plane">
+<rect width="420" height="340" fill="#e2eae7" rx="12"/>
+<g font-size="14" fill="#123844">
+<path d="M248 20V320" stroke="#a34928" stroke-dasharray="4 4" stroke-width="2"/>
+<path d="M248 25V120" stroke="#123844" stroke-width="7"/>
+<text x="266" y="60">Blade plane</text>
+<path d="M40 275V80l-6 10m6-10 6 10" stroke="#123844" stroke-width="2" fill="none"/>
+<text x="19" y="209" transform="rotate(-90 19 209)">Carriage travel</text>
+<rect x="65" y="148" width="172" height="147" rx="5" fill="#507690"/>
+<rect id="loaf" x="90" y="162" width="206" height="119" rx="4" fill="#ffc670"/>
+<rect id="slice" x="248" y="162" width="48" height="119" fill="#da8531"/>
+<text x="134" y="226">Loaf</text>
+<rect id="plate" x="296" y="143" width="10" height="166" fill="#098576"/>
+<text x="317" y="203">Support</text><text x="317" y="221">plate</text>
+<text id="dim" x="257" y="137" font-weight="bold">12 mm</text>
+</g></svg>
+<div><label for="gap">Nominal gap in millimetres</label><input type="range" id="gap" min="8" max="14" step="2" value="12">
+<label for="length">Usable loaf length in millimetres</label> <input id="length" type="number" min="1" max="2000" value="240">
+<output id="result"></output><small>Ideal yield assumes no lost crumbs, compression or trimming. Enter only the portion you can handle with the OEM guard. This is a planning diagram, not a dial conversion or a capacity claim.</small>
+<a href="order.csv">US order list</a> · <a href="https://www.nesco.com/wp-content/uploads/2025/11/FS-250-CUG_7-24-25_Lo-Res.pdf">Read the manual</a></div></section>
+<h2>Test five consecutive slices</h2>
+<p>Once the machine is off, stopped and unplugged, measure away from it. Enter the average of the left and right thickness of each slice in mm. Select the intended target above.</p>
+<div id="samples"></div><output id="score" aria-live="polite"></output>
+<small>Proposed screening limits only. Review taper, tearing and guard engagement separately. No data leaves this page.</small>
+<img src="docs/model.svg" alt="Hand-driven printed model assembly">
+<script>
+const el=id=>document.getElementById(id)
+for(let i=1;i<=5;i++)el('samples').insertAdjacentHTML('beforeend','<input type="number" min="0.1" step="0.1" placeholder="#'+i+'" aria-label="Slice '+i+'"> ')
+function update(){
+ const g=+el('gap').value,L=+el('length').value,w=g*4
+ el('plate').setAttribute('x',248+w)
+ el('loaf').setAttribute('width',158+w)
+ el('slice').setAttribute('width',w)
+ el('dim').textContent=g+' mm'
+ el('result').textContent=L && el('length').checkValidity()?Math.floor(L/g)+' whole slices · '+L%g+' mm left over':'Enter 1–2000 whole mm'
+ const a=Array.from(el('samples').children,x=>+x.value)
+ const m=a.reduce((x,y)=>x+y,0)/5,r=Math.max(...a)-Math.min(...a)
+ el('score').textContent=a.every(x=>x>0)?'Mean '+m.toFixed(2)+' mm · range '+r.toFixed(2)+' mm · '+(Math.abs(m-g)<=1.000001&&r<=2.000001?'Within proposed limits':'Outside proposed limits'):'Waiting for five positive measurements'
+}
+document.addEventListener('input',update)
+update()
+</script></html>
