@@ -1,3 +1,13 @@
+# Café D · Electric motor and torque study
+
+[Calculations and candidate prices](sizing/README.md) · [Download the project ZIP](https://github.com/techmore/bread-slicer/archive/refs/heads/main.zip)
+
+Open **sizing/Motor.html** after extracting the ZIP. The ½ hp blade motor is a candidate only. Actual loaf loads are unmeasured and the complete build exceeds the target budget with these selections.
+
+![Sensitivity analysis](sizing/preview.png)
+
+---
+
 # Café C · Electric drive study
 
 [Two-motor mechanism and evidence](drive/README.md) · [17 supplier lines](drive/candidates.csv) · [Download ZIP](https://github.com/techmore/bread-slicer/archive/refs/heads/main.zip)
