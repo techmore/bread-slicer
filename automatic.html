@@ -1,0 +1,65 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Automatic slicer · planning model</title>
+<style>
+body{background:#f6f5ee;color:#123844;font:17px/1.5 system-ui;max-width:980px;margin:4% auto;padding:0 5%}
+h1{font-size:clamp(32px,5vw,54px);letter-spacing:-.05em;line-height:1.08;margin:12px 0}
+b,a,output{color:#07675d}svg{width:100%;display:block;margin:20px auto}
+section{display:grid;grid-template-columns:repeat(auto-fit,minmax(155px,1fr));gap:20px}
+input,select{box-sizing:border-box;width:100%;padding:8px;font:inherit;accent-color:#087568}
+output{display:block;border-block:1px solid #a7bfb6;font-size:22px;font-weight:650;padding:16px 0;margin:16px 0}
+small{display:block;margin:10px 0}
+</style>
+<b>02 &nbsp; / &nbsp; AUTOMATIC SLICER CONCEPT</b>
+<h1>Sourdough · 600–1,500 g</h1>
+<p>Load a cooled loaf, select a thickness and close the lid. Press Start. The machine holds, advances and slices the loaf while you stay nearby. Unload after a verified safe stop.</p>
+<label>Example profiles · illustrative dimensions only<select id="profile"><option>Custom measurements</option><option>Round · small</option><option>Round · large</option><option>Long · small</option><option>Long · large</option></select></label><br><br>
+<section>
+<label>Length (mm)<input type="number" id="length" min="1" max="600" value="260"></label>
+<label>Widest point (mm)<input type="number" id="width" min="1" max="500" value="135"></label>
+<label>Highest point (mm)<input type="number" id="height" min="1" max="500" value="115"></label>
+<label>Slice (mm)<select id="thick"><option>8</option><option>10</option><option selected>12</option><option>14</option></select></label>
+<label>Cycle condition<select id="fault"><option>Normal</option><option>Grip slipping</option><option>Feed blocked</option><option>Tray missing</option><option>Lid unlocked</option><option>Power restored</option></select></label>
+</section>
+<svg viewBox="0 0 820 295" role="img" aria-label="Side view showing the proposed division of the loaf into two end pieces and even slices, above a crumb drawer">
+<rect x="10" y="5" width="800" height="282" rx="24" fill="#dfeae6"/>
+<text x="36" y="36" fill="#123844" font-size="16">PLANNED CUTS   /   SIDE VIEW</text>
+<text x="781" y="36" text-anchor="end" fill="#123844" font-size="16">LOCKED ENCLOSURE</text>
+<rect x="45" y="202" width="730" height="13" rx="4" fill="#25485a"/>
+<rect x="90" y="228" width="640" height="39" rx="7" fill="#14766e"/>
+<text x="410" y="254" fill="white" font-size="17" text-anchor="middle">Front pull-out crumb drawer</text>
+<g id="drawing"></g></svg>
+<output id="out" aria-live="polite"></output>
+<small id="bounds"></small>
+<p>Width affects screening only. The side view uses different horizontal and vertical scales. Gold shows full slices. Dark ends share the remainder so the last cut never targets a tiny sliver. The illustration shows the planned result inside the cabinet, not the blade path. The two end allowances are provisional.</p>
+<a href="docs/automatic.md">Engineering requirements</a> · <a href="index.html">Five-slice calculator</a>
+<script>
+const get=id=>document.getElementById(id)
+const limits=[150,480,85,330,70,155],end=18
+function plan(l,w,h,t,f){
+ const [a,b,c,d,e,g]=limits
+ if(f!=='Normal')return {msg:f+' · Motion inhibited. Require fault review and deliberate reset. No automatic retry.'}
+ if(![l,w,h].every(Number.isInteger)||l<a||l>b||w<c||w>d||h<e||h>g)return {msg:'Outside proposed range · Reject before starting.'}
+ const n=Math.floor((l-2*end)/t),heel=(l-n*t)/2
+ return {n,heel,msg:n+' × '+t+' mm slices · two '+heel+' mm ends · '+(n+1)+' cuts'}
+}
+get('profile').oninput=()=>{
+ const dims=[[260,135,115],[190,190,100],[310,310,145],[250,105,95],[460,160,140]][get('profile').selectedIndex]
+ ;['length','width','height'].forEach((id,i)=>get(id).value=dims[i])
+}
+for(const id of ['length','width','height'])get(id).oninput=()=>get('profile').selectedIndex=0
+function update(){
+ const l=+get('length').value,w=+get('width').value,h=+get('height').value,t=+get('thick').value
+ const p=plan(l,w,h,t,get('fault').value)
+ get('out').textContent=p.msg
+ const [a,b,c,d,e,g]=limits
+ get('bounds').textContent='Provisional design range in mm: L '+a+'–'+b+' · W '+c+'–'+d+' · H '+e+'–'+g+'. Geometry only. No prediction of grip, safety or actual accuracy.'
+ let s=''
+ if(p.n){
+ const x=410-l*.73,y=202-h*.95
+ s='<rect x="'+x+'" y="'+y+'" width="'+1.46*l+'" height="'+(h*.95)+'" rx="18" fill="#ab612f"/>'
+ for(let i=0;i<p.n;i++)s+='<rect x="'+(x+1.46*p.heel+1.46*i*t)+'" y="'+y+'" width="'+(1.46*t-1.5)+'" height="'+(h*.95)+'" fill="#ffc670"/>'
+ }else s='<text x="410" y="136" text-anchor="middle" font-size="28" fill="#913a26">HOLD</text>'
+ get('drawing').innerHTML=s
+}
+document.addEventListener('input',update);update()
+</script></html>

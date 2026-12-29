@@ -1,4 +1,17 @@
-# Powered bread slicer | FS-250 study
+# Automatic sourdough slicer | Small bakery and café
+
+**Current direction** — 600–1,500 g rounds and long loaves. Load once, choose thickness and run the enclosed cycle without holding the bread. Supervision required. No purchase approved or made.
+
+[Design and acceptance tests](docs/automatic.md) · [Commercial quote checklist](bakery-quote.csv) · [Bakery trial log](docs/bakery-trial.csv) · [Download project](https://github.com/techmore/bread-slicer/archive/refs/heads/main.zip)
+
+Open **automatic.html** from the extracted folder to try sample loaf sizes, select thickness and explore fault responses. It is a planning tool. The commercial candidate is the [JAC Varia 1000 with automatic claw](https://www.jac-machines.com/us/varia-1000-etl). Verify performance with your bread before ordering.
+
+---
+
+## Archived manual-feed study
+
+The FS-250, order.csv, index.html and printed model below are retained for comparison only. **Do not order these for the hands-free requirement or motorize the manual carriage.**
+
 
 For a US home kitchen, start with the **NESCO FS-250** if the loaf fits with the guard in place and a maximum nominal slice of **14.29 mm** is enough. It is electrically driven and manually fed. For a 16 mm toast slice, rule it out. For a wide boule, establish capacity first.
 
