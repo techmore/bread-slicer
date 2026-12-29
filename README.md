@@ -1,3 +1,13 @@
+# Café C · Electric drive study
+
+[Two-motor mechanism and evidence](drive/README.md) · [17 supplier lines](drive/candidates.csv) · [Download ZIP](https://github.com/techmore/bread-slicer/archive/refs/heads/main.zip)
+
+Open **drive/Drive.html** in the extracted folder. Electric motors provide both the sawing and feeding motions. The mechanism is a simulation. A working automatic slicer under $1,000 is still unverified.
+
+![Electric drive](drive/drive.png)
+
+---
+
 # Café B · Stationary-loaf redesign
 
 [3D model and under-$1,000 feasibility review](bench/README.md) · [Download project](https://github.com/techmore/bread-slicer/archive/refs/heads/main.zip)
